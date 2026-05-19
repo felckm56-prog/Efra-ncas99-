@@ -1,0 +1,2 @@
+# Efra-ncas99-
+&lt;*>_CONTAINER_REGISTRY_SERVER
